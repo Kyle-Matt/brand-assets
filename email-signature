@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<table width="421" border="0" cellspacing="0" cellpadding="0" style="font-family: Arial, Helvetica, sans-serif;">
+  <tr>
+    <!-- Logo -->
+    <td width="158" valign="middle">
+      <img src="https://raw.githubusercontent.com/Kyle-Matt/brand-assets/f9351bfe4296b5dd42c10329241b634672b2b99e/Prime%20Royal%20Logo.png" 
+           alt="Prime Royal Logo" width="158" style="display:block;">
+    </td>
+
+    <!-- Divider -->
+    <td width="2" style="background:#e94239;"></td>
+
+    <!-- Spacer -->
+    <td width="22"></td>
+
+    <!-- Right Content -->
+    <td width="239" valign="top">
+
+      <!-- Name -->
+      <div style="font-size:17px; font-weight:400; color:#000000; line-height:20px; margin-top:31px;">
+        Sabitha Kanjedath
+      </div>
+
+      <!-- Title -->
+      <div style="font-size:13px; color:#000000; line-height:20px;">
+        HR Manager
+      </div>
+
+      <div style="height:10px;"></div>
+
+      <!-- Contact Block -->
+      <table width="239" border="0" cellspacing="0" cellpadding="0" style="font-family: Arial, Helvetica, sans-serif;">
+
+        <!-- Mobile -->
+        <tr>
+          <td width="28" valign="top">
+            <img src="https://raw.githubusercontent.com/Kyle-Matt/brand-assets/f9351bfe4296b5dd42c10329241b634672b2b99e/Cellphone.png" 
+                 alt="Mobile" width="20" style="display:block;">
+          </td>
+          <td valign="top" style="font-size:13px; color:#000000; line-height:18px;">
+            <a href="tel:+971521846052" style="text-decoration:none; color:#000000;">+971 52 184 6052</a>
+          </td>
+        </tr>
+
+        <tr><td height="5"></td></tr>
+
+        <!-- Landline -->
+        <tr>
+          <td width="28" valign="top">
+            <img src="https://raw.githubusercontent.com/Kyle-Matt/brand-assets/f9351bfe4296b5dd42c10329241b634672b2b99e/Telephone.png" 
+                 alt="Telephone" width="20" style="display:block;">
+          </td>
+          <td valign="top" style="font-size:13px; color:#000000; line-height:18px;">
+            <a href="tel:+97148786759" style="text-decoration:none; color:#000000;">+971 4 878 6759</a>
+          </td>
+        </tr>
+
+        <tr><td height="5"></td></tr>
+
+        <!-- Location -->
+        <tr>
+          <td width="28" valign="top">
+            <img src="https://raw.githubusercontent.com/Kyle-Matt/brand-assets/f9351bfe4296b5dd42c10329241b634672b2b99e/Location.png" 
+                 alt="Location" width="20" style="display:block;">
+          </td>
+          <td valign="top" style="font-size:13px; color:#000000; line-height:18px;">
+            Address: G06, Churchill Towers,<br>
+            Business Bay, Dubai
+          </td>
+        </tr>
+
+      </table>
+
+      <div style="height:10px;"></div>
+
+      <!-- Social Icons -->
+      <table width="239" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td width="43">
+            <a href="https://www.linkedin.com/company/primeroyal/">
+              <img src="https://raw.githubusercontent.com/Kyle-Matt/brand-assets/f9351bfe4296b5dd42c10329241b634672b2b99e/Linkedin.png" 
+                   alt="LinkedIn" width="24" style="display:block;">
+            </a>
+          </td>
+
+          <td width="30">
+            <a href="http://www.primeroyal.ae/">
+              <img src="https://raw.githubusercontent.com/Kyle-Matt/brand-assets/f9351bfe4296b5dd42c10329241b634672b2b99e/Website.png" 
+                   alt="Website" width="24" style="display:block;">
+            </a>
+          </td>
+
+          <td width="173"></td>
+        </tr>
+      </table>
+
+      <div style="height:31px;"></div>
+
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
